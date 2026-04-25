@@ -1,0 +1,66 @@
+
+> novastyle-whatsapp-commerce@0.1.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3001
+
+ ✓ Starting...
+
+   We detected TypeScript in your project and reconfigured your tsconfig.json file for you. Strict-mode is set to false by default.
+   The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+   	- include was updated to add '.next-dev/types/**/*.ts'
+
+ ✓ Ready in 2.4s
+ ○ Compiling / ...
+ ✓ Compiled / in 11.1s (613 modules)
+ GET / 200 in 11884ms
+ GET / 200 in 144ms
+ GET / 200 in 182ms
+ ○ Compiling /icon.svg ...
+ ✓ Compiled /icon.svg in 840ms (363 modules)
+ GET /icon.svg 200 in 1112ms
+ GET /icon.svg 200 in 27ms
+ ○ Compiling /collections ...
+ ✓ Compiled /collections in 1268ms (650 modules)
+ GET /icon.svg 200 in 45ms
+ GET /icon.svg 200 in 21ms
+ ○ Compiling /collections/[slug] ...
+ ✓ Compiled /collections/[slug] in 669ms (644 modules)
+ GET /icon.svg 200 in 88ms
+ GET /icon.svg 200 in 19ms
+ GET /icon.svg 200 in 43ms
+ GET /icon.svg 200 in 17ms
+ GET /icon.svg 200 in 46ms
+ GET /icon.svg 200 in 15ms
+ GET /icon.svg 200 in 30ms
+ GET /icon.svg 200 in 12ms
+ GET /icon.svg 200 in 24ms
+ GET /icon.svg 200 in 18ms
+ ○ Compiling /product/[slug] ...
+ ✓ Compiled /product/[slug] in 1182ms (663 modules)
+ GET /icon.svg 200 in 89ms
+ GET /icon.svg 200 in 16ms
+ GET /icon.svg 200 in 66ms
+ GET /icon.svg 200 in 21ms
+ GET /icon.svg 200 in 17ms
+ GET /icon.svg 200 in 17ms
+ ✓ Compiled in 3.1s (645 modules)
+ GET /product/inexistant 200 in 541ms
+ GET /product/bazin-eclipse 200 in 167ms
+ GET /collections/invalide 200 in 218ms
+ ✓ Compiled in 5.5s (641 modules)
+ ✓ Compiled in 2.1s (641 modules)
+ ✓ Compiled in 7.9s (626 modules)
+ ✓ Compiled in 4s (640 modules)
+ ✓ Compiled in 2.8s (640 modules)
+ ✓ Compiled in 5.3s (639 modules)
+ ✓ Compiled in 2.4s (639 modules)
+ ✓ Compiled in 2.5s (639 modules)
+ ✓ Compiled in 662ms (639 modules)
+ ✓ Compiled in 1998ms (639 modules)
+ ✓ Compiled in 1347ms (639 modules)
+ ✓ Compiled in 1421ms (639 modules)
+ ✓ Compiled in 2.3s (639 modules)
+[?25h

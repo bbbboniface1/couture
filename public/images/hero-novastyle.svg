@@ -1,0 +1,25 @@
+<svg width="1200" height="1400" viewBox="0 0 1200 1400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1400" fill="#F4EFE8"/>
+  <rect x="50" y="50" width="1100" height="1300" rx="44" fill="url(#paint0_linear)"/>
+  <circle cx="248" cy="278" r="160" fill="#D57A42" fill-opacity="0.2"/>
+  <circle cx="980" cy="1110" r="210" fill="#0F5B4F" fill-opacity="0.14"/>
+  <path d="M702 278C640 304 584 374 566 474C546 586 596 710 708 810C822 914 866 1032 848 1140H1070V278H702Z" fill="#0F5B4F"/>
+  <path d="M794 268C684 332 620 446 614 570C608 692 676 802 816 902C906 966 964 1056 986 1172H1118V176H840L794 268Z" fill="#083730"/>
+  <path d="M360 1090C458 1050 514 972 528 878C540 786 514 678 466 584C420 492 398 398 428 306C356 340 298 406 272 500C236 628 258 796 328 936C364 1006 374 1058 360 1090Z" fill="#E7D9C7"/>
+  <path d="M408 1116C474 1074 514 992 526 896C538 798 516 696 474 608C432 520 416 430 444 350C398 370 354 416 326 480C290 564 284 684 316 808C336 888 366 1000 408 1116Z" fill="#111111"/>
+  <circle cx="445" cy="291" r="88" fill="#111111"/>
+  <path d="M430 370C512 370 582 438 594 520L628 754C636 812 602 866 548 890L486 918C426 946 354 918 330 858L280 732C254 664 260 588 296 524L334 460C356 406 390 370 430 370Z" fill="#F8F4EE"/>
+  <path d="M612 728C698 774 810 778 910 738V1178H598L612 728Z" fill="#D57A42"/>
+  <rect x="116" y="105" width="274" height="122" rx="61" fill="#FFFFFF" fill-opacity="0.72"/>
+  <text x="168" y="157" fill="#111111" font-family="Georgia, serif" font-size="34" letter-spacing="4">NOVA</text>
+  <text x="168" y="198" fill="#0F5B4F" font-family="Arial, sans-serif" font-size="18" letter-spacing="8">WHATSAPP COMMERCE</text>
+  <text x="120" y="1204" fill="#FFFFFF" font-family="Georgia, serif" font-size="104" letter-spacing="8">STYLE</text>
+  <text x="126" y="1268" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="22" letter-spacing="12">LOOKBOOK 2026</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="120" y1="80" x2="1098" y2="1312" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF9"/>
+      <stop offset="0.58" stop-color="#F0E8DD"/>
+      <stop offset="1" stop-color="#E7DFD3"/>
+    </linearGradient>
+  </defs>
+</svg>

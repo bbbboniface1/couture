@@ -1,0 +1,13 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1200" fill="#F3ECDD"/>
+  <rect x="42" y="42" width="816" height="1116" rx="36" fill="#FDFBF7"/>
+  <circle cx="686" cy="270" r="160" fill="#0F5B4F" fill-opacity="0.16"/>
+  <path d="M120 742C210 580 338 498 500 476C656 454 772 494 830 590C758 750 648 860 492 918C336 980 210 922 120 742Z" fill="#D57A42"/>
+  <path d="M152 886C250 786 362 738 488 742C614 748 730 806 826 918V1062H152V886Z" fill="#111111"/>
+  <path d="M174 202C294 188 392 234 472 336C554 438 584 552 560 684C452 632 362 566 286 484C210 400 172 306 174 202Z" fill="#E4D8C8"/>
+  <path d="M572 156C650 188 708 244 752 324C796 406 810 496 790 596C730 560 680 512 644 452C608 392 584 294 572 156Z" fill="#0F5B4F"/>
+  <rect x="100" y="98" width="238" height="76" rx="38" fill="#FFFFFF" fill-opacity="0.82"/>
+  <text x="134" y="146" fill="#111111" font-family="Georgia, serif" font-size="30" letter-spacing="3">TEXTURE</text>
+  <text x="102" y="1022" fill="#FFFFFF" font-family="Georgia, serif" font-size="76" letter-spacing="5">CANVAS</text>
+  <text x="104" y="1074" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" letter-spacing="9">NOVA MATERIALS</text>
+</svg>

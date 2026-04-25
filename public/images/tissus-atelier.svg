@@ -1,0 +1,12 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1200" fill="#EFE6DA"/>
+  <rect x="44" y="44" width="812" height="1112" rx="34" fill="#F8F4EE"/>
+  <path d="M94 718C204 632 264 482 280 280C362 384 442 448 566 486C664 516 742 572 782 668C726 754 638 820 504 868C360 918 226 914 94 718Z" fill="#0F5B4F"/>
+  <path d="M84 820C178 726 318 686 442 712C572 738 686 798 810 944V1072H84V820Z" fill="#111111"/>
+  <path d="M136 160C236 136 334 170 414 240C494 312 556 426 604 592C482 572 384 518 298 424C208 326 154 238 136 160Z" fill="#D57A42" fill-opacity="0.88"/>
+  <path d="M500 180C600 212 676 274 734 366C792 462 812 568 794 686C708 648 642 604 588 536C534 466 502 346 500 180Z" fill="#E4D8C8"/>
+  <rect x="112" y="98" width="202" height="76" rx="38" fill="#FFFFFF" fill-opacity="0.75"/>
+  <text x="148" y="145" fill="#111111" font-family="Georgia, serif" font-size="30" letter-spacing="3">TISSUS</text>
+  <text x="112" y="1014" fill="#FFFFFF" font-family="Georgia, serif" font-size="82" letter-spacing="4">ATELIER</text>
+  <text x="116" y="1066" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" letter-spacing="8">MATERIAL STUDY</text>
+</svg>

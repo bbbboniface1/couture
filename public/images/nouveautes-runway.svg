@@ -1,0 +1,15 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1200" fill="#EFE8DE"/>
+  <rect x="42" y="42" width="816" height="1116" rx="36" fill="#FBF9F5"/>
+  <path d="M118 936C202 822 308 756 438 738C568 720 688 758 806 854V1070H118V936Z" fill="#111111"/>
+  <path d="M518 166C634 212 714 308 766 456C674 468 590 446 514 396C438 344 396 270 392 176L518 166Z" fill="#D57A42"/>
+  <circle cx="438" cy="248" r="84" fill="#111111"/>
+  <path d="M356 342C432 390 500 390 572 342L626 430C664 490 674 562 652 630L596 810C580 882 520 934 446 934C372 934 312 882 296 810L240 630C218 562 228 490 266 430L356 342Z" fill="#0F5B4F"/>
+  <path d="M284 622C400 676 524 678 646 626L690 760C566 824 404 826 240 762L284 622Z" fill="#E9DDCC"/>
+  <path d="M320 934H444L424 1114H350L320 934Z" fill="#111111"/>
+  <path d="M488 934H612L658 1114H566L488 934Z" fill="#111111"/>
+  <rect x="106" y="96" width="250" height="76" rx="38" fill="#FFFFFF" fill-opacity="0.78"/>
+  <text x="140" y="144" fill="#111111" font-family="Georgia, serif" font-size="30" letter-spacing="3">NOUVEAUTES</text>
+  <text x="106" y="1022" fill="#FFFFFF" font-family="Georgia, serif" font-size="88" letter-spacing="4">RUNWAY</text>
+  <text x="112" y="1076" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" letter-spacing="9">DROP 01</text>
+</svg>

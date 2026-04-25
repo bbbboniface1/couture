@@ -1,0 +1,584 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.3
+2 info using node@v22.20.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\HP\Documents\couture\.npmrc
+5 silly config load:file:C:\Users\HP\.npmrc
+6 silly config load:file:C:\Users\HP\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install sharp
+8 verbose argv "install" "sharp" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\HP\Documents\couture\.npm-cache\_logs\2026-04-25T13_08_54_705Z-
+10 verbose logfile C:\Users\HP\Documents\couture\.npm-cache\_logs\2026-04-25T13_08_54_705Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest sharp@*
+15 silly packumentCache full:https://registry.npmjs.org/sharp cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/sharp 597ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/sharp set size:undefined disposed:false
+18 silly placeDep ROOT sharp@0.34.5 OK for: novastyle-whatsapp-commerce@0.1.0 want: *
+19 silly fetch manifest semver@^7.7.3
+20 silly packumentCache full:https://registry.npmjs.org/semver cache-miss
+21 silly fetch manifest @img/colour@^1.0.0
+22 silly packumentCache full:https://registry.npmjs.org/@img%2fcolour cache-miss
+23 silly fetch manifest detect-libc@^2.1.2
+24 silly packumentCache full:https://registry.npmjs.org/detect-libc cache-miss
+25 silly fetch manifest @img/sharp-wasm32@0.34.5
+26 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-wasm32 cache-miss
+27 silly fetch manifest @img/sharp-linux-arm@0.34.5
+28 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm cache-miss
+29 silly fetch manifest @img/sharp-linux-x64@0.34.5
+30 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-x64 cache-miss
+31 silly fetch manifest @img/sharp-win32-x64@0.34.5
+32 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-x64 cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/npm 939ms
+34 http fetch GET 200 https://registry.npmjs.org/semver 355ms (cache miss)
+35 silly packumentCache full:https://registry.npmjs.org/semver set size:undefined disposed:false
+36 silly fetch manifest @img/sharp-darwin-x64@0.34.5
+37 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-x64 cache-miss
+38 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-x64 449ms (cache miss)
+39 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-x64 set size:undefined disposed:false
+40 silly fetch manifest @img/sharp-win32-ia32@0.34.5
+41 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-ia32 cache-miss
+42 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-win32-x64 464ms (cache miss)
+43 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-x64 set size:undefined disposed:false
+44 silly fetch manifest @img/sharp-linux-arm64@0.34.5
+45 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm64 cache-miss
+46 http fetch GET 200 https://registry.npmjs.org/@img%2fcolour 512ms (cache miss)
+47 silly packumentCache full:https://registry.npmjs.org/@img%2fcolour set size:undefined disposed:false
+48 silly fetch manifest @img/sharp-linux-ppc64@0.34.5
+49 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-ppc64 cache-miss
+50 http fetch GET 200 https://registry.npmjs.org/detect-libc 519ms (cache miss)
+51 silly packumentCache full:https://registry.npmjs.org/detect-libc set size:undefined disposed:false
+52 silly fetch manifest @img/sharp-linux-s390x@0.34.5
+53 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-s390x cache-miss
+54 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-arm 527ms (cache miss)
+55 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm set size:undefined disposed:false
+56 silly fetch manifest @img/sharp-win32-arm64@0.34.5
+57 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-arm64 cache-miss
+58 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-darwin-x64 188ms (cache miss)
+59 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-x64 set size:undefined disposed:false
+60 silly fetch manifest @img/sharp-darwin-arm64@0.34.5
+61 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-arm64 cache-miss
+62 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-win32-ia32 141ms (cache miss)
+63 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-ia32 set size:undefined disposed:false
+64 silly fetch manifest @img/sharp-linux-riscv64@0.34.5
+65 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-riscv64 cache-miss
+66 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-ppc64 147ms (cache miss)
+67 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-ppc64 set size:undefined disposed:false
+68 silly fetch manifest @img/sharp-linuxmusl-x64@0.34.5
+69 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 cache-miss
+70 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-s390x 170ms (cache miss)
+71 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-s390x set size:undefined disposed:false
+72 silly fetch manifest @img/sharp-linuxmusl-arm64@0.34.5
+73 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 cache-miss
+74 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-wasm32 706ms (cache miss)
+75 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-wasm32 set size:undefined disposed:false
+76 silly fetch manifest @img/sharp-libvips-linux-arm@1.2.4
+77 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm cache-miss
+78 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-win32-arm64 181ms (cache miss)
+79 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-win32-arm64 set size:undefined disposed:false
+80 silly fetch manifest @img/sharp-libvips-linux-x64@1.2.4
+81 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 cache-miss
+82 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-darwin-arm64 190ms (cache miss)
+83 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-darwin-arm64 set size:undefined disposed:false
+84 silly fetch manifest @img/sharp-libvips-darwin-x64@1.2.4
+85 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-x64 cache-miss
+86 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 149ms (cache miss)
+87 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-x64 set size:undefined disposed:false
+88 silly fetch manifest @img/sharp-libvips-linux-arm64@1.2.4
+89 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 cache-miss
+90 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-arm64 362ms (cache miss)
+91 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-arm64 set size:undefined disposed:false
+92 silly fetch manifest @img/sharp-libvips-linux-ppc64@1.2.4
+93 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-ppc64 cache-miss
+94 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 158ms (cache miss)
+95 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linuxmusl-arm64 set size:undefined disposed:false
+96 silly fetch manifest @img/sharp-libvips-linux-s390x@1.2.4
+97 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-s390x cache-miss
+98 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 181ms (cache miss)
+99 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-x64 set size:undefined disposed:false
+100 silly fetch manifest @img/sharp-libvips-darwin-arm64@1.2.4
+101 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 cache-miss
+102 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm 202ms (cache miss)
+103 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm set size:undefined disposed:false
+104 silly fetch manifest @img/sharp-libvips-linux-riscv64@1.2.4
+105 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-riscv64 cache-miss
+106 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-linux-riscv64 322ms (cache miss)
+107 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-linux-riscv64 set size:undefined disposed:false
+108 silly fetch manifest @img/sharp-libvips-linuxmusl-x64@1.2.4
+109 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 cache-miss
+110 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 154ms (cache miss)
+111 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-arm64 set size:undefined disposed:false
+112 silly fetch manifest @img/sharp-libvips-linuxmusl-arm64@1.2.4
+113 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 cache-miss
+114 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-ppc64 142ms (cache miss)
+115 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-ppc64 set size:undefined disposed:false
+116 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-s390x 150ms (cache miss)
+117 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-s390x set size:undefined disposed:false
+118 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 142ms (cache miss)
+119 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-arm64 set size:undefined disposed:false
+120 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linux-riscv64 178ms (cache miss)
+121 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linux-riscv64 set size:undefined disposed:false
+122 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 179ms (cache miss)
+123 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-x64 set size:undefined disposed:false
+124 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-darwin-x64 361ms (cache miss)
+125 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-darwin-x64 set size:undefined disposed:false
+126 http fetch GET 200 https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 163ms (cache miss)
+127 silly packumentCache full:https://registry.npmjs.org/@img%2fsharp-libvips-linuxmusl-arm64 set size:undefined disposed:false
+128 silly placeDep ROOT @img/colour@1.1.0 OK for: sharp@0.34.5 want: ^1.0.0
+129 silly placeDep ROOT @img/sharp-darwin-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+130 silly placeDep ROOT @img/sharp-darwin-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+131 silly placeDep ROOT @img/sharp-libvips-darwin-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+132 silly placeDep ROOT @img/sharp-libvips-darwin-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+133 silly placeDep ROOT @img/sharp-libvips-linux-arm@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+134 silly placeDep ROOT @img/sharp-libvips-linux-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+135 silly placeDep ROOT @img/sharp-libvips-linux-ppc64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+136 silly placeDep ROOT @img/sharp-libvips-linux-riscv64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+137 silly placeDep ROOT @img/sharp-libvips-linux-s390x@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+138 silly placeDep ROOT @img/sharp-libvips-linux-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+139 silly placeDep ROOT @img/sharp-libvips-linuxmusl-arm64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+140 silly placeDep ROOT @img/sharp-libvips-linuxmusl-x64@1.2.4 OK for: sharp@0.34.5 want: 1.2.4
+141 silly placeDep ROOT @img/sharp-linux-arm@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+142 silly placeDep ROOT @img/sharp-linux-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+143 silly placeDep ROOT @img/sharp-linux-ppc64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+144 silly placeDep ROOT @img/sharp-linux-riscv64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+145 silly placeDep ROOT @img/sharp-linux-s390x@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+146 silly placeDep ROOT @img/sharp-linux-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+147 silly placeDep ROOT @img/sharp-linuxmusl-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+148 silly placeDep ROOT @img/sharp-linuxmusl-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+149 silly placeDep ROOT @img/sharp-wasm32@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+150 silly placeDep ROOT @img/sharp-win32-arm64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+151 silly placeDep ROOT @img/sharp-win32-ia32@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+152 silly placeDep ROOT @img/sharp-win32-x64@0.34.5 OK for: sharp@0.34.5 want: 0.34.5
+153 silly placeDep ROOT detect-libc@2.1.2 OK for: sharp@0.34.5 want: ^2.1.2
+154 silly placeDep ROOT semver@7.7.4 OK for: sharp@0.34.5 want: ^7.7.3
+155 silly fetch manifest @emnapi/runtime@^1.7.0
+156 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fruntime cache-miss
+157 http fetch GET 200 https://registry.npmjs.org/@emnapi%2fruntime 203ms (cache miss)
+158 silly packumentCache full:https://registry.npmjs.org/@emnapi%2fruntime set size:undefined disposed:false
+159 silly placeDep ROOT @emnapi/runtime@1.10.0 OK for: @img/sharp-wasm32@0.34.5 want: ^1.7.0
+160 silly reify moves {}
+161 silly audit bulk request {
+161 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+161 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+161 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+161 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+161 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+161 silly audit   '@next/env': [ '14.2.35' ],
+161 silly audit   '@next/swc-darwin-arm64': [ '14.2.33' ],
+161 silly audit   '@next/swc-darwin-x64': [ '14.2.33' ],
+161 silly audit   '@next/swc-linux-arm64-gnu': [ '14.2.33' ],
+161 silly audit   '@next/swc-linux-arm64-musl': [ '14.2.33' ],
+161 silly audit   '@next/swc-linux-x64-gnu': [ '14.2.33' ],
+161 silly audit   '@next/swc-linux-x64-musl': [ '14.2.33' ],
+161 silly audit   '@next/swc-win32-arm64-msvc': [ '14.2.33' ],
+161 silly audit   '@next/swc-win32-ia32-msvc': [ '14.2.33' ],
+161 silly audit   '@next/swc-win32-x64-msvc': [ '14.2.33' ],
+161 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+161 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+161 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+161 silly audit   '@swc/counter': [ '0.1.3' ],
+161 silly audit   '@swc/helpers': [ '0.5.5' ],
+161 silly audit   '@types/node': [ '20.19.39' ],
+161 silly audit   '@types/prop-types': [ '15.7.15' ],
+161 silly audit   '@types/react': [ '18.3.28' ],
+161 silly audit   '@types/react-dom': [ '18.3.7' ],
+161 silly audit   'any-promise': [ '1.3.0' ],
+161 silly audit   anymatch: [ '3.1.3' ],
+161 silly audit   arg: [ '5.0.2' ],
+161 silly audit   autoprefixer: [ '10.5.0' ],
+161 silly audit   'baseline-browser-mapping': [ '2.10.21' ],
+161 silly audit   'binary-extensions': [ '2.3.0' ],
+161 silly audit   braces: [ '3.0.3' ],
+161 silly audit   browserslist: [ '4.28.2' ],
+161 silly audit   busboy: [ '1.6.0' ],
+161 silly audit   'camelcase-css': [ '2.0.1' ],
+161 silly audit   'caniuse-lite': [ '1.0.30001790' ],
+161 silly audit   chokidar: [ '3.6.0' ],
+161 silly audit   'glob-parent': [ '5.1.2', '6.0.2' ],
+161 silly audit   'client-only': [ '0.0.1' ],
+161 silly audit   commander: [ '4.1.1' ],
+161 silly audit   cssesc: [ '3.0.0' ],
+161 silly audit   csstype: [ '3.2.3' ],
+161 silly audit   didyoumean: [ '1.2.2' ],
+161 silly audit   dlv: [ '1.1.3' ],
+161 silly audit   'electron-to-chromium': [ '1.5.344' ],
+161 silly audit   'es-errors': [ '1.3.0' ],
+161 silly audit   escalade: [ '3.2.0' ],
+161 silly audit   'fast-glob': [ '3.3.3' ],
+161 silly audit   fastq: [ '1.20.1' ],
+161 silly audit   'fill-range': [ '7.1.1' ],
+161 silly audit   'fraction.js': [ '5.3.4' ],
+161 silly audit   fsevents: [ '2.3.3' ],
+161 silly audit   'function-bind': [ '1.1.2' ],
+161 silly audit   'graceful-fs': [ '4.2.11' ],
+161 silly audit   hasown: [ '2.0.3' ],
+161 silly audit   'is-binary-path': [ '2.1.0' ],
+161 silly audit   'is-core-module': [ '2.16.1' ],
+161 silly audit   'is-extglob': [ '2.1.1' ],
+161 silly audit   'is-glob': [ '4.0.3' ],
+161 silly audit   'is-number': [ '7.0.0' ],
+161 silly audit   jiti: [ '1.21.7' ],
+161 silly audit   'js-tokens': [ '4.0.0' ],
+161 silly audit   lilconfig: [ '3.1.3' ],
+161 silly audit   'lines-and-columns': [ '1.2.4' ],
+161 silly audit   'loose-envify': [ '1.4.0' ],
+161 silly audit   merge2: [ '1.4.1' ],
+161 silly audit   micromatch: [ '4.0.8' ],
+161 silly audit   mz: [ '2.7.0' ],
+161 silly audit   nanoid: [ '3.3.11' ],
+161 silly audit   next: [ '14.2.35' ],
+161 silly audit   postcss: [ '8.4.31', '8.5.10' ],
+161 silly audit   'node-releases': [ '2.0.38' ],
+161 silly audit   'normalize-path': [ '3.0.0' ],
+161 silly audit   'object-assign': [ '4.1.1' ],
+161 silly audit   'object-hash': [ '3.0.0' ],
+161 silly audit   'path-parse': [ '1.0.7' ],
+161 silly audit   picocolors: [ '1.1.1' ],
+161 silly audit   picomatch: [ '2.3.2', '4.0.4' ],
+161 silly audit   pify: [ '2.3.0' ],
+161 silly audit   pirates: [ '4.0.7' ],
+161 silly audit   'postcss-import': [ '15.1.0' ],
+161 silly audit   'postcss-js': [ '4.1.0' ],
+161 silly audit   'postcss-load-config': [ '6.0.1' ],
+161 silly audit   'postcss-nested': [ '6.2.0' ],
+161 silly audit   'postcss-selector-parser': [ '6.1.2' ],
+161 silly audit   'postcss-value-parser': [ '4.2.0' ],
+161 silly audit   'queue-microtask': [ '1.2.3' ],
+161 silly audit   react: [ '18.3.1' ],
+161 silly audit   'react-dom': [ '18.3.1' ],
+161 silly audit   'read-cache': [ '1.0.0' ],
+161 silly audit   readdirp: [ '3.6.0' ],
+161 silly audit   resolve: [ '1.22.12' ],
+161 silly audit   reusify: [ '1.1.0' ],
+161 silly audit   'run-parallel': [ '1.2.0' ],
+161 silly audit   scheduler: [ '0.23.2' ],
+161 silly audit   'source-map-js': [ '1.2.1' ],
+161 silly audit   streamsearch: [ '1.1.0' ],
+161 silly audit   'styled-jsx': [ '5.1.1' ],
+161 silly audit   sucrase: [ '3.35.1' ],
+161 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+161 silly audit   tailwindcss: [ '3.4.19' ],
+161 silly audit   thenify: [ '3.3.1' ],
+161 silly audit   'thenify-all': [ '1.6.0' ],
+161 silly audit   tinyglobby: [ '0.2.16' ],
+161 silly audit   fdir: [ '6.5.0' ],
+161 silly audit   'to-regex-range': [ '5.0.1' ],
+161 silly audit   'ts-interface-checker': [ '0.1.13' ],
+161 silly audit   tslib: [ '2.8.1' ],
+161 silly audit   typescript: [ '5.9.3' ],
+161 silly audit   'undici-types': [ '6.21.0' ],
+161 silly audit   'update-browserslist-db': [ '1.2.3' ],
+161 silly audit   'util-deprecate': [ '1.0.2' ],
+161 silly audit   sharp: [ '0.34.5' ],
+161 silly audit   '@img/colour': [ '1.1.0' ],
+161 silly audit   '@img/sharp-darwin-arm64': [ '0.34.5' ],
+161 silly audit   '@img/sharp-darwin-x64': [ '0.34.5' ],
+161 silly audit   '@img/sharp-libvips-darwin-arm64': [ '1.2.4' ],
+161 silly audit   '@img/sharp-libvips-darwin-x64': [ '1.2.4' ],
+161 silly audit   '@img/sharp-libvips-linux-arm': [ '1.2.4' ],
+161 silly audit   '@img/sharp-libvips-linux-arm64': [ '1.2.4' ],
+161 silly audit   '@img/sharp-libvips-linux-ppc64': [ '1.2.4' ],
+161 silly audit   '@img/sharp-libvips-linux-riscv64': [ '1.2.4' ],
+161 silly audit   '@img/sharp-libvips-linux-s390x': [ '1.2.4' ],
+161 silly audit   '@img/sharp-libvips-linux-x64': [ '1.2.4' ],
+161 silly audit   '@img/sharp-libvips-linuxmusl-arm64': [ '1.2.4' ],
+161 silly audit   '@img/sharp-libvips-linuxmusl-x64': [ '1.2.4' ],
+161 silly audit   '@img/sharp-linux-arm': [ '0.34.5' ],
+161 silly audit   '@img/sharp-linux-arm64': [ '0.34.5' ],
+161 silly audit   '@img/sharp-linux-ppc64': [ '0.34.5' ],
+161 silly audit   '@img/sharp-linux-riscv64': [ '0.34.5' ],
+161 silly audit   '@img/sharp-linux-s390x': [ '0.34.5' ],
+161 silly audit   '@img/sharp-linux-x64': [ '0.34.5' ],
+161 silly audit   '@img/sharp-linuxmusl-arm64': [ '0.34.5' ],
+161 silly audit   '@img/sharp-linuxmusl-x64': [ '0.34.5' ],
+161 silly audit   '@img/sharp-wasm32': [ '0.34.5' ],
+161 silly audit   '@img/sharp-win32-arm64': [ '0.34.5' ],
+161 silly audit   '@img/sharp-win32-ia32': [ '0.34.5' ],
+161 silly audit   '@img/sharp-win32-x64': [ '0.34.5' ],
+161 silly audit   'detect-libc': [ '2.1.2' ],
+161 silly audit   semver: [ '7.7.4' ],
+161 silly audit   '@emnapi/runtime': [ '1.10.0' ]
+161 silly audit }
+162 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-win32-ia32
+163 silly reify mark deleted [
+163 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-win32-ia32'
+163 silly reify ]
+164 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-win32-arm64
+165 silly reify mark deleted [
+165 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-win32-arm64'
+165 silly reify ]
+166 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-wasm32
+167 silly reify mark deleted [
+167 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-wasm32'
+167 silly reify ]
+168 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@emnapi\runtime
+169 silly reify mark deleted [ 'C:\\Users\\HP\\Documents\\couture\\node_modules\\@emnapi\\runtime' ]
+170 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-linuxmusl-x64
+171 silly reify mark deleted [
+171 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-linuxmusl-x64'
+171 silly reify ]
+172 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-linuxmusl-arm64
+173 silly reify mark deleted [
+173 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-linuxmusl-arm64'
+173 silly reify ]
+174 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-linux-x64
+175 silly reify mark deleted [
+175 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-linux-x64'
+175 silly reify ]
+176 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-linux-s390x
+177 silly reify mark deleted [
+177 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-linux-s390x'
+177 silly reify ]
+178 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-linux-riscv64
+179 silly reify mark deleted [
+179 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-linux-riscv64'
+179 silly reify ]
+180 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-linux-ppc64
+181 silly reify mark deleted [
+181 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-linux-ppc64'
+181 silly reify ]
+182 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-linux-arm64
+183 silly reify mark deleted [
+183 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-linux-arm64'
+183 silly reify ]
+184 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-linux-arm
+185 silly reify mark deleted [
+185 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-linux-arm'
+185 silly reify ]
+186 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-libvips-linuxmusl-x64
+187 silly reify mark deleted [
+187 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-libvips-linuxmusl-x64'
+187 silly reify ]
+188 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-libvips-linuxmusl-arm64
+189 silly reify mark deleted [
+189 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-libvips-linuxmusl-arm64'
+189 silly reify ]
+190 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-libvips-linux-x64
+191 silly reify mark deleted [
+191 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-libvips-linux-x64'
+191 silly reify ]
+192 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-libvips-linux-s390x
+193 silly reify mark deleted [
+193 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-libvips-linux-s390x'
+193 silly reify ]
+194 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-libvips-linux-riscv64
+195 silly reify mark deleted [
+195 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-libvips-linux-riscv64'
+195 silly reify ]
+196 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-libvips-linux-ppc64
+197 silly reify mark deleted [
+197 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-libvips-linux-ppc64'
+197 silly reify ]
+198 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-libvips-linux-arm64
+199 silly reify mark deleted [
+199 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-libvips-linux-arm64'
+199 silly reify ]
+200 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-libvips-linux-arm
+201 silly reify mark deleted [
+201 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-libvips-linux-arm'
+201 silly reify ]
+202 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-libvips-darwin-x64
+203 silly reify mark deleted [
+203 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-libvips-darwin-x64'
+203 silly reify ]
+204 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-libvips-darwin-arm64
+205 silly reify mark deleted [
+205 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-libvips-darwin-arm64'
+205 silly reify ]
+206 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-darwin-x64
+207 silly reify mark deleted [
+207 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-darwin-x64'
+207 silly reify ]
+208 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@img\sharp-darwin-arm64
+209 silly reify mark deleted [
+209 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-darwin-arm64'
+209 silly reify ]
+210 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\fsevents
+211 silly reify mark deleted [ 'C:\\Users\\HP\\Documents\\couture\\node_modules\\fsevents' ]
+212 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@next\swc-win32-ia32-msvc
+213 silly reify mark deleted [
+213 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@next\\swc-win32-ia32-msvc'
+213 silly reify ]
+214 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@next\swc-win32-arm64-msvc
+215 silly reify mark deleted [
+215 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@next\\swc-win32-arm64-msvc'
+215 silly reify ]
+216 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@next\swc-linux-x64-musl
+217 silly reify mark deleted [
+217 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@next\\swc-linux-x64-musl'
+217 silly reify ]
+218 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@next\swc-linux-x64-gnu
+219 silly reify mark deleted [
+219 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@next\\swc-linux-x64-gnu'
+219 silly reify ]
+220 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@next\swc-linux-arm64-musl
+221 silly reify mark deleted [
+221 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@next\\swc-linux-arm64-musl'
+221 silly reify ]
+222 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@next\swc-linux-arm64-gnu
+223 silly reify mark deleted [
+223 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@next\\swc-linux-arm64-gnu'
+223 silly reify ]
+224 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@next\swc-darwin-x64
+225 silly reify mark deleted [
+225 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@next\\swc-darwin-x64'
+225 silly reify ]
+226 verbose reify failed optional dependency C:\Users\HP\Documents\couture\node_modules\@next\swc-darwin-arm64
+227 silly reify mark deleted [
+227 silly reify   'C:\\Users\\HP\\Documents\\couture\\node_modules\\@next\\swc-darwin-arm64'
+227 silly reify ]
+228 http cache @emnapi/runtime@https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.10.0.tgz 1ms (cache hit)
+229 http cache semver@https://registry.npmjs.org/semver/-/semver-7.7.4.tgz 0ms (cache hit)
+230 http cache detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 0ms (cache hit)
+231 silly tarball no local data for @emnapi/runtime@https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.10.0.tgz. Extracting by manifest.
+232 silly tarball no local data for semver@https://registry.npmjs.org/semver/-/semver-7.7.4.tgz. Extracting by manifest.
+233 http cache @img/sharp-win32-x64@https://registry.npmjs.org/@img/sharp-win32-x64/-/sharp-win32-x64-0.34.5.tgz 0ms (cache hit)
+234 http cache sharp@https://registry.npmjs.org/sharp/-/sharp-0.34.5.tgz 0ms (cache hit)
+235 http cache @img/colour@https://registry.npmjs.org/@img/colour/-/colour-1.1.0.tgz 0ms (cache hit)
+236 silly tarball no local data for detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz. Extracting by manifest.
+237 silly tarball no local data for @img/sharp-win32-x64@https://registry.npmjs.org/@img/sharp-win32-x64/-/sharp-win32-x64-0.34.5.tgz. Extracting by manifest.
+238 silly tarball no local data for sharp@https://registry.npmjs.org/sharp/-/sharp-0.34.5.tgz. Extracting by manifest.
+239 silly tarball no local data for @img/colour@https://registry.npmjs.org/@img/colour/-/colour-1.1.0.tgz. Extracting by manifest.
+240 http fetch GET 200 https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 232ms (cache miss)
+241 http fetch GET 200 https://registry.npmjs.org/@img/colour/-/colour-1.1.0.tgz 234ms (cache miss)
+242 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 317ms
+243 silly audit report {
+243 silly audit report   next: [
+243 silly audit report     {
+243 silly audit report       id: 1112593,
+243 silly audit report       url: 'https://github.com/advisories/GHSA-9g9p-9gw9-jx7f',
+243 silly audit report       title: 'Next.js self-hosted applications vulnerable to DoS via Image Optimizer remotePatterns configuration',
+243 silly audit report       severity: 'moderate',
+243 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.10',
+243 silly audit report       cwe: [Array],
+243 silly audit report       cvss: [Object]
+243 silly audit report     },
+243 silly audit report     {
+243 silly audit report       id: 1112653,
+243 silly audit report       url: 'https://github.com/advisories/GHSA-h25m-26qc-wcjf',
+243 silly audit report       title: 'Next.js HTTP request deserialization can lead to DoS when using insecure React Server Components',
+243 silly audit report       severity: 'high',
+243 silly audit report       vulnerable_versions: '>=13.0.0 <15.0.8',
+243 silly audit report       cwe: [Array],
+243 silly audit report       cvss: [Object]
+243 silly audit report     },
+243 silly audit report     {
+243 silly audit report       id: 1114897,
+243 silly audit report       url: 'https://github.com/advisories/GHSA-ggv3-7p47-pfv8',
+243 silly audit report       title: 'Next.js: HTTP request smuggling in rewrites',
+243 silly audit report       severity: 'moderate',
+243 silly audit report       vulnerable_versions: '>=9.5.0 <15.5.13',
+243 silly audit report       cwe: [Array],
+243 silly audit report       cvss: [Object]
+243 silly audit report     },
+243 silly audit report     {
+243 silly audit report       id: 1114940,
+243 silly audit report       url: 'https://github.com/advisories/GHSA-3x4c-7xq6-9pq8',
+243 silly audit report       title: 'Next.js: Unbounded next/image disk cache growth can exhaust storage',
+243 silly audit report       severity: 'moderate',
+243 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.14',
+243 silly audit report       cwe: [Array],
+243 silly audit report       cvss: [Object]
+243 silly audit report     },
+243 silly audit report     {
+243 silly audit report       id: 1116376,
+243 silly audit report       url: 'https://github.com/advisories/GHSA-q4gf-8mx6-v5v3',
+243 silly audit report       title: 'Next.js has a Denial of Service with Server Components',
+243 silly audit report       severity: 'high',
+243 silly audit report       vulnerable_versions: '>=13.0.0 <15.5.15',
+243 silly audit report       cwe: [Array],
+243 silly audit report       cvss: [Object]
+243 silly audit report     }
+243 silly audit report   ],
+243 silly audit report   postcss: [
+243 silly audit report     {
+243 silly audit report       id: 1117015,
+243 silly audit report       url: 'https://github.com/advisories/GHSA-qx2v-qp2m-jg93',
+243 silly audit report       title: 'PostCSS has XSS via Unescaped </style> in its CSS Stringify Output',
+243 silly audit report       severity: 'moderate',
+243 silly audit report       vulnerable_versions: '<8.5.10',
+243 silly audit report       cwe: [Array],
+243 silly audit report       cvss: [Object]
+243 silly audit report     }
+243 silly audit report   ]
+243 silly audit report }
+244 silly packumentCache corgi:https://registry.npmjs.org/next cache-miss
+245 silly packumentCache corgi:https://registry.npmjs.org/postcss cache-miss
+246 http fetch GET 200 https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.10.0.tgz 362ms (cache miss)
+247 http fetch GET 200 https://registry.npmjs.org/semver/-/semver-7.7.4.tgz 443ms (cache miss)
+248 http fetch GET 200 https://registry.npmjs.org/sharp/-/sharp-0.34.5.tgz 489ms (cache miss)
+249 http fetch GET 200 https://registry.npmjs.org/postcss 245ms (cache miss)
+250 silly packumentCache corgi:https://registry.npmjs.org/postcss set size:undefined disposed:false
+251 http fetch GET 200 https://registry.npmjs.org/next 1258ms (cache miss)
+252 silly packumentCache corgi:https://registry.npmjs.org/next set size:undefined disposed:false
+253 http fetch GET 200 https://registry.npmjs.org/@img/sharp-win32-x64/-/sharp-win32-x64-0.34.5.tgz 6082ms (cache miss)
+254 info run sharp@0.34.5 install node_modules/sharp node install/check.js || npm run build
+255 info run sharp@0.34.5 install { code: 'EPERM', signal: undefined }
+256 warn cleanup Failed to remove some directories [
+256 warn cleanup   [
+256 warn cleanup     '\\\\?\\C:\\Users\\HP\\Documents\\couture\\node_modules\\@img',
+256 warn cleanup     [Error: EPERM: operation not permitted, rmdir 'C:\Users\HP\Documents\couture\node_modules\@img\sharp-win32-x64\lib'] {
+256 warn cleanup       errno: -4048,
+256 warn cleanup       code: 'EPERM',
+256 warn cleanup       syscall: 'rmdir',
+256 warn cleanup       path: 'C:\\Users\\HP\\Documents\\couture\\node_modules\\@img\\sharp-win32-x64\\lib'
+256 warn cleanup     }
+256 warn cleanup   ]
+256 warn cleanup ]
+257 verbose stack Error: spawn EPERM
+257 verbose stack     at ChildProcess.spawn (node:internal/child_process:420:11)
+257 verbose stack     at spawn (node:child_process:787:9)
+257 verbose stack     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:39:16)
+257 verbose stack     at spawnWithShell (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:124:10)
+257 verbose stack     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:12:12)
+257 verbose stack     at runScriptPkg (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script-pkg.js:79:13)
+257 verbose stack     at runScript (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script.js:9:12)
+257 verbose stack     at C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\rebuild.js:329:17
+257 verbose stack     at run (C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:67:22)
+257 verbose stack     at C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:84:9
+258 error code EPERM
+259 error syscall spawn
+260 error errno -4048
+261 error Error: spawn EPERM
+261 error     at ChildProcess.spawn (node:internal/child_process:420:11)
+261 error     at spawn (node:child_process:787:9)
+261 error     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:39:16)
+261 error     at spawnWithShell (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:124:10)
+261 error     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:12:12)
+261 error     at runScriptPkg (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script-pkg.js:79:13)
+261 error     at runScript (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script.js:9:12)
+261 error     at C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\rebuild.js:329:17
+261 error     at run (C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:67:22)
+261 error     at C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:84:9 {
+261 error   errno: -4048,
+261 error   code: 'EPERM',
+261 error   syscall: 'spawn'
+261 error }
+262 error
+262 error The operation was rejected by your operating system.
+262 error It's possible that the file was already in use (by a text editor or antivirus),
+262 error or that you lack permissions to access it.
+262 error
+262 error If you believe this might be a permissions issue, please double-check the
+262 error permissions of the file and its containing directories, or try running
+262 error the command again as root/Administrator.
+263 silly unfinished npm timer reify 1777122536578
+264 silly unfinished npm timer reify:build 1777122545075
+265 silly unfinished npm timer build 1777122545076
+266 silly unfinished npm timer build:deps 1777122545077
+267 silly unfinished npm timer build:run:install 1777122545101
+268 silly unfinished npm timer build:run:install:node_modules/sharp 1777122545102
+269 verbose cwd C:\Users\HP\Documents\couture
+270 verbose os Windows_NT 10.0.26200
+271 verbose node v22.20.0
+272 verbose npm  v10.9.3
+273 notice
+273 notice New major version of npm available! 10.9.3 -> 11.13.0
+273 notice Changelog: https://github.com/npm/cli/releases/tag/v11.13.0
+273 notice To update run: npm install -g npm@11.13.0
+273 notice  { force: true, [Symbol(proc-log.meta)]: true }
+274 verbose exit -4048
+275 verbose code -4048
+276 error A complete log of this run can be found in: C:\Users\HP\Documents\couture\.npm-cache\_logs\2026-04-25T13_08_54_705Z-debug-0.log

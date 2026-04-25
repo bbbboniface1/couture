@@ -1,0 +1,15 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1200" fill="#EEE7DD"/>
+  <rect x="44" y="44" width="812" height="1112" rx="34" fill="#F8F5EF"/>
+  <path d="M546 178C674 222 752 320 784 464C718 480 648 472 578 438C508 404 462 336 448 230L546 178Z" fill="#D57A42"/>
+  <circle cx="432" cy="258" r="86" fill="#111111"/>
+  <path d="M340 360C420 402 492 402 556 360L610 430C644 472 656 532 644 590L594 804C582 866 530 910 466 910H426C362 910 310 866 298 804L248 590C236 532 248 472 282 430L340 360Z" fill="#F7F4EF"/>
+  <path d="M262 578C344 620 446 636 610 602V1030H262V578Z" fill="#111111"/>
+  <path d="M266 602C352 638 458 646 608 622V724C484 758 370 756 266 720V602Z" fill="#0F5B4F"/>
+  <path d="M292 1032H406L378 1118H294L292 1032Z" fill="#D57A42"/>
+  <path d="M508 1032H632L654 1118H530L508 1032Z" fill="#D57A42"/>
+  <rect x="106" y="96" width="218" height="74" rx="37" fill="#FFFFFF" fill-opacity="0.76"/>
+  <text x="142" y="143" fill="#111111" font-family="Georgia, serif" font-size="29" letter-spacing="3">STUDIO</text>
+  <text x="102" y="1028" fill="#111111" font-family="Georgia, serif" font-size="80" letter-spacing="4">ENSEMBLE</text>
+  <text x="106" y="1080" fill="#111111" font-family="Arial, sans-serif" font-size="18" letter-spacing="9">NOVA LINE</text>
+</svg>
